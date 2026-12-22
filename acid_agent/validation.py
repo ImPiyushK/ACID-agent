@@ -1,5 +1,6 @@
 """Validation gate (semantic consistency enforcement).
 
+
 Four components are scored, each `pass` / `watch` / `retry` / `skipped`:
 
   1. execution_observation — structured exit code / stdout / stderr classification
