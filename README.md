@@ -6,6 +6,7 @@ Only validated work reaches the workspace; failed attempts are rolled back and l
 
 Implementation of *"Agentic Transactions: Towards ACID-Compliant Agent Systems"* (Sun, Wang, Li).
 
+
 ## What it does
 
 ```
