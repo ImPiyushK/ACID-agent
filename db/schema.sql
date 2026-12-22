@@ -10,6 +10,7 @@ BEGIN
 END
 $$;
 
+
 -- Migration: gate signals moved from relative divergences to raw log-prob
 -- surprise/ratio (see acid_agent/confidence.py). Old columns are kept so
 -- historical rows stay readable; new runs write the new ones.
